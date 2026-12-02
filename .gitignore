@@ -1,0 +1,20 @@
+# PlatformIO build & cache files
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python virtual environment & bytecode
+signal.venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# VS Code workspace settings (keep or remove depending on preference)
+.vscode/
+
+# OS & temporary files
+.DS_Store
+*~
+*.swp
+*.bak
