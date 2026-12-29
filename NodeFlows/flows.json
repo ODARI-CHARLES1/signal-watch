@@ -1,0 +1,432 @@
+[
+    {
+        "id": "e23933751d7d03d4",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "231c5475fefdcc77",
+        "type": "mqtt-broker",
+        "name": "SignalWatch_HiveMQ",
+        "broker": "\tbroker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "5c4c2955fdb7457c",
+        "type": "ui_group",
+        "name": "LIve Signal Waveform",
+        "tab": "3a79e59a0375857d",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3a79e59a0375857d",
+        "type": "ui_tab",
+        "name": "SIgnal Watch",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "846e491bc958df54",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "92715e7cf0c1b269",
+        "type": "ui_group",
+        "name": "Model Prediction Confidence",
+        "tab": "3a79e59a0375857d",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c541e32a23819244",
+        "type": "ui_group",
+        "name": "Predicted Class",
+        "tab": "3a79e59a0375857d",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9d3bd65e65654cb2",
+        "type": "mqtt in",
+        "z": "e23933751d7d03d4",
+        "name": "",
+        "topic": "signalwatch/odari/signal",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "231c5475fefdcc77",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 400,
+        "y": 480,
+        "wires": [
+            [
+                "ebea94caeb2fa397"
+            ]
+        ]
+    },
+    {
+        "id": "ebea94caeb2fa397",
+        "type": "json",
+        "z": "e23933751d7d03d4",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 610,
+        "y": 480,
+        "wires": [
+            [
+                "86f97f8509898ab6",
+                "6b61c7bfd57d7ea4"
+            ]
+        ]
+    },
+    {
+        "id": "86f97f8509898ab6",
+        "type": "debug",
+        "z": "e23933751d7d03d4",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1000,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "6b61c7bfd57d7ea4",
+        "type": "function",
+        "z": "e23933751d7d03d4",
+        "name": "function 1",
+        "func": "\nlet data = msg.payload;\n\n// Handle either a JSON string or an object\nif (typeof data === \"string\") {\n    try {\n        data = JSON.parse(data);\n    } catch (error) {\n        node.warn(\"Invalid JSON signal message\");\n        return null;\n    }\n}\n\n// Extract numerical signal value\nconst value = Number(data.value);\n\nif (!Number.isFinite(value)) {\n    node.warn(\"Invalid signal value\");\n    return null;\n}\n\n// Prepare chart message\nmsg.topic = \"Signal\";\nmsg.payload = value;\nmsg.timestamp = Date.now();\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 620,
+        "wires": [
+            [
+                "915e80481305ec71"
+            ]
+        ]
+    },
+    {
+        "id": "915e80481305ec71",
+        "type": "ui_chart",
+        "z": "e23933751d7d03d4",
+        "name": "",
+        "group": "5c4c2955fdb7457c",
+        "order": 0,
+        "width": "6",
+        "height": "6",
+        "label": "Live Signal Waveform ",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "bezier",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "60",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1040,
+        "y": 620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "84ee7f7807aa2e83",
+        "type": "json",
+        "z": "e23933751d7d03d4",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 630,
+        "y": 700,
+        "wires": [
+            [
+                "963e49bef6b812ac",
+                "98a92a0e359462ad"
+            ]
+        ]
+    },
+    {
+        "id": "2ed41b0476fc3bcb",
+        "type": "mqtt in",
+        "z": "e23933751d7d03d4",
+        "name": "",
+        "topic": "signalwatch/odari/inference",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "231c5475fefdcc77",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 410,
+        "y": 700,
+        "wires": [
+            [
+                "84ee7f7807aa2e83"
+            ]
+        ]
+    },
+    {
+        "id": "963e49bef6b812ac",
+        "type": "function",
+        "z": "e23933751d7d03d4",
+        "name": "function 2",
+        "func": "let data = msg.payload;\n\nif (typeof data === \"string\") {\n    try {\n        data = JSON.parse(data);\n    } catch (error) {\n        node.warn(\"Invalid inference JSON\");\n        return null;\n    }\n}\n\nconst predictedClass = String(data.class || \"Unknown\");\nconst confidence = Number(data.confidence);\n\nif (!Number.isFinite(confidence)) {\n    node.warn(\"Invalid confidence\");\n    return null;\n}\n\n// Output 1: Predicted class\nconst classMsg = {\n    payload: predictedClass\n};\n\n// Output 2: Confidence percentage\nconst confidenceMsg = {\n    payload: confidence * 100\n};\n\nreturn confidenceMsg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 700,
+        "wires": [
+            [
+                "1ba42d717dd2ea1a"
+            ]
+        ]
+    },
+    {
+        "id": "1ba42d717dd2ea1a",
+        "type": "ui_gauge",
+        "z": "e23933751d7d03d4",
+        "name": "",
+        "group": "92715e7cf0c1b269",
+        "order": 2,
+        "width": "6",
+        "height": "6",
+        "gtype": "wave",
+        "title": "Model Confidence",
+        "label": "%",
+        "format": "{{value}}",
+        "min": 0,
+        "max": "100",
+        "colors": [
+            "#b30000",
+            "#e6e600",
+            "#3ccb3a"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 1030,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "98a92a0e359462ad",
+        "type": "function",
+        "z": "e23933751d7d03d4",
+        "name": "function 3",
+        "func": "let data = msg.payload;\n\nif (typeof data === \"string\") {\n    try {\n        data = JSON.parse(data);\n    } catch (error) {\n        node.warn(\"Invalid inference JSON\");\n        return null;\n    }\n}\n\nconst predictedClass = String(data.class || \"Unknown\");\nconst confidence = Number(data.confidence);\n\nif (!Number.isFinite(confidence)) {\n    node.warn(\"Invalid confidence\");\n    return null;\n}\n\n// Output 1: Predicted class\nconst classMsg = {\n    payload: predictedClass\n};\n\n// Output 2: Confidence percentage\nconst confidenceMsg = {\n    payload: confidence * 100\n};\n\nreturn classMsg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 840,
+        "wires": [
+            [
+                "e943b9c211c778b7"
+            ]
+        ]
+    },
+    {
+        "id": "e943b9c211c778b7",
+        "type": "ui_text",
+        "z": "e23933751d7d03d4",
+        "group": "c541e32a23819244",
+        "order": 2,
+        "width": "6",
+        "height": "6",
+        "name": "",
+        "label": "Predicted Class",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1020,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "b69b0cd87a056e4a",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
