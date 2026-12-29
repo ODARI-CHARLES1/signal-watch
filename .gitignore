@@ -12,7 +12,7 @@ __pycache__/
 
 # VS Code workspace settings (keep or remove depending on preference)
 .vscode/
-
+.vscode 
 # OS & temporary files
 .DS_Store
 *~
