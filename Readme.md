@@ -1,8 +1,6 @@
 # Signal Watch — TinyML Anomaly Detection on ESP32
 
 An end-to-end embedded machine learning (TinyML) project that detects time-series signal anomalies directly on an **ESP32-WROOM-32**microcontroller using **Edge Impulse**,**Wokwi**  and **PlatformIO**.
-
-
 The system classifies live 50 Hz waveform streams into two states:
 
 * **`normal`**: Smooth periodic sine wave with minor background noise ($\pm 1.05$ amplitude).
@@ -227,7 +225,7 @@ DSP: 2 ms | Classification: 1 ms -> anomaly: 0.01  normal: 0.99
 When switched to chaotic high-amplitude spikes, the classifier immediately shifts confidence (`~0.99`) to `anomaly`:
 
 ```text
-DSP: 2 ms | Classification: 1 ms -> anomaly: 0.99  normal: 0.01
+DSP: 2 ms | Classification: 1 ms -> anomaly: 0.990  normal: 0.010
 ```
 
 ---
